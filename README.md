@@ -2,6 +2,8 @@
 
 Проект содержит сквозные тесты на JavaScript с Selenium WebDriver и фреймворком `node:test`. Для запуска нужны Node.js 22 или новее, Google Chrome и доступ к интернету. Selenium Manager подбирает совместимый ChromeDriver при первом запуске.
 
+[Отчёт по лабораторной работе № 3 (Word)](lab-3-report.docx)
+
 В терминале VS Code из папки проекта выполни `npm ci`, затем `npm test`.
 
 | Тест | Сценарий |
